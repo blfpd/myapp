@@ -1,0 +1,11 @@
+name = "myapp"
+version = "1.0.0"
+description = "A Gleam-Erlang-Rustler-Rust FFI test"
+licences = ["WTFPL"]
+repository = { type = "github", user = "blfpd", repo = "myapp" }
+
+[dependencies]
+gleam_stdlib = ">= 0.44.0 and < 2.0.0"
+
+[dev-dependencies]
+gleeunit = ">= 1.0.0 and < 2.0.0"
